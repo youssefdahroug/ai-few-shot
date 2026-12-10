@@ -1,0 +1,5 @@
+cache/
+weights/
+data/
+*.zip
+__pycache__/

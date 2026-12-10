@@ -1,0 +1,12 @@
+{
+  "n_way": 20,
+  "episodes": 300,
+  "protonet_step": 1200,
+  "20way_1shot": {
+    "chance": 0.05,
+    "pixel": 0.25723333314061164,
+    "supervised": 0.8607000005245209,
+    "protonet": 0.8965000005563101,
+    "protonet_ci95": 0.00422927875533254
+  }
+}
